@@ -1,38 +1,37 @@
-# vue-accounts-form
+# Vue Accounts Form
 
-This template should help get you started developing with Vue 3 in Vite.
+This is a Vue.js application for managing user accounts. It supports two types of accounts: LDAP and local accounts with passwords.
 
-## Recommended IDE Setup
+## Features
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Add, edit, and delete accounts
+- Support for LDAP and local account types
+- Form validation
+- Responsive UI using Element Plus
+- Persistent storage with Pinia
 
-## Recommended Browser Setup
+## Technologies Used
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Vue 3
+- TypeScript
+- Vite
+- Element Plus
+- Pinia
+- VueUse
 
-## Customize configuration
+## Project Structure
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- src/components/: Vue components for the UI
+- src/stores/: Pinia store for state management
+- src/assets/: Static assets like logos and styles
 
-## Project Setup
+## Setup
 
-```sh
-npm install
-```
+1. Clone the repository
+2. Install dependencies: npm install
+3. Run the development server: npm run dev
+4. Open http://localhost:5173 in your browser
 
-### Compile and Hot-Reload for Development
+## Build
 
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+To build for production: npm run build
